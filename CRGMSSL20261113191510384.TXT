@@ -1,0 +1,18 @@
+202012345 ;402;1581;1211;Credito Auto concessionaria Teste                                                                   ;00000000000032777;P;BE02722;
+202012345 ;402;1581;1212;Credito Auto concessionaria Teste                                                                   ;00000000000038518;P;BE02722;
+202012345 ;402;1581;1213;Credito Auto concessionaria Teste                                                                   ;00000000000122575;P;BE02722;
+202012345 ;402;1581;2013;Credito Auto concessionaria Teste                                                                   ;00000000000103132;P;BE02722;
+202012345 ;402;1581;2002;Credito Auto concessionaria Teste                                                                   ;00000000000303235;N;BE02722;
+202012345 ;402;1581;1251;Credito Auto concessionaria Teste                                                                   ;00000000000007643;P;BE02722;
+202012345 ;402;5246;1211;Credito Auto concessionaria Jul 25                                                                  ;00000000000178417;P;BE02722;
+202012345 ;402;5246;1212;Credito Auto concessionaria Jul 25                                                                  ;00000000000163611;P;BE02722;
+202012345 ;402;5246;1213;Credito Auto concessionaria Jul 25                                                                  ;00000000000096043;P;BE02722;
+202012345 ;402;5246;2013;Credito Auto concessionaria Jul 25                                                                  ;00000000000007580;N;BE02722;
+202012345 ;402;5246;2002;Credito Auto concessionaria Jul 25                                                                  ;00000000000102764;P;BE02722;
+202012345 ;402;5246;1251;Credito Auto concessionaria Jul 25                                                                  ;00000000000262216;P;BE02722;
+202012346 ;402;1580;1211;Credito Auto concessionaria Jul 25                                                                  ;00000000000063311;N;BE02722;
+202012346 ;402;1580;1212;Credito Auto concessionaria Jul 25                                                                  ;00000000000012161;P;BE02722;
+202012346 ;402;1580;1213;Credito Auto concessionaria Jul 25                                                                  ;00000000000178857;P;BE02722;
+202012346 ;402;1580;2013;Credito Auto concessionaria Jul 25                                                                  ;00000000000175915;P;BE02722;
+202012346 ;402;1580;2002;Credito Auto concessionaria Jul 25                                                                  ;00000000000204109;P;BE02722;
+202012346 ;402;1580;1251;Credito Auto concessionaria Jul 25                                                                  ;00000000000211066;P;BE02722;
